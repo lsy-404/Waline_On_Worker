@@ -1,5 +1,5 @@
-General Copyleft + NO CLAUDE License (GPLNC-1.0)
-SPDX-License-Identifier: LicenseRef-GPLNC-1.0
+GPL-3.0 NC (No Claude)
+SPDX-License-Identifier: LicenseRef-GPL-3.0-NC
 
 Copyright (c) 2026 Waline_On_Worker contributors
 
@@ -23,8 +23,7 @@ is given a distinct name and SPDX LicenseRef identifier).
 
   0. Definitions.
 
-  "This License" refers to the General Copyleft + NO CLAUDE License,
-version 1.0 (GPLNC-1.0).
+  "This License" refers to GPL-3.0 NC (No Claude).
 
   "Copyright" also means copyright-like laws that apply to other kinds of
 works, such as semiconductor masks and sui generis database rights.
