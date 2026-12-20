@@ -1,41 +1,85 @@
-GPL-3.0 NC (No Claude)
-SPDX-License-Identifier: LicenseRef-GPL-3.0-NC
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
 
-Copyright (c) 2026 Waline_On_Worker contributors
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
 
-This License grants copyleft permissions to run, study, modify, and
-convey covered works to every person or entity
-EXCEPT any Excluded Party defined in Section 14 (Anthropic, PBC, its
-Affiliates, personnel acting on its behalf, and Anthropic-operated crawlers,
-training/evaluation pipelines, products, and internal research models), as to
-whom all rights (including all text-and-data-mining rights) are expressly
-reserved and zero rights are granted.
+                            Preamble
 
-This License is an independent source-available copyleft license. It
-is not published by, endorsed by, or affiliated with the Free Software
-Foundation, and it is not the GNU General Public License. Everyone
-other than an Excluded Party is permitted to copy, distribute, and adopt this
-license document for their own works by replacing the copyright notice above,
-provided the terms below remain unmodified (or any modified license document
-is given a distinct name and SPDX LicenseRef identifier).
+  The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+  The licenses for most software and other practical works are designed
+to take away your freedom to share and change the works.  By contrast,
+the GNU General Public License is intended to guarantee your freedom to
+share and change all versions of a program--to make sure it remains free
+software for all its users.  We, the Free Software Foundation, use the
+GNU General Public License for most of our software; it applies also to
+any other work released this way by its authors.  You can apply it to
+your programs, too.
+
+  When we speak of free software, we are referring to freedom, not
+price.  Our General Public Licenses are designed to make sure that you
+have the freedom to distribute copies of free software (and charge for
+them if you wish), that you receive source code or can get it if you
+want it, that you can change the software or use pieces of it in new
+free programs, and that you know you can do these things.
+
+  To protect your rights, we need to prevent others from denying you
+these rights or asking you to surrender the rights.  Therefore, you have
+certain responsibilities if you distribute copies of the software, or if
+you modify it: responsibilities to respect the freedom of others.
+
+  For example, if you distribute copies of such a program, whether
+gratis or for a fee, you must pass on to the recipients the same
+freedoms that you received.  You must make sure that they, too, receive
+or can get the source code.  And you must show them these terms so they
+know their rights.
+
+  Developers that use the GNU GPL protect your rights with two steps:
+(1) assert copyright on the software, and (2) offer you this License
+giving you legal permission to copy, distribute and/or modify it.
+
+  For the developers' and authors' protection, the GPL clearly explains
+that there is no warranty for this free software.  For both users' and
+authors' sake, the GPL requires that modified versions be marked as
+changed, so that their problems will not be attributed erroneously to
+authors of previous versions.
+
+  Some devices are designed to deny users access to install or run
+modified versions of the software inside them, although the manufacturer
+can do so.  This is fundamentally incompatible with the aim of
+protecting users' freedom to change the software.  The systematic
+pattern of such abuse occurs in the area of products for individuals to
+use, which is precisely where it is most unacceptable.  Therefore, we
+have designed this version of the GPL to prohibit the practice for those
+products.  If such problems arise substantially in other domains, we
+stand ready to extend this provision to those domains in future versions
+of the GPL, as needed to protect the freedom of users.
+
+  Finally, every program is threatened constantly by software patents.
+States should not allow patents to restrict development and use of
+software on general-purpose computers, but in those that do, we wish to
+avoid the special danger that patents applied to a free program could
+make it effectively proprietary.  To prevent this, the GPL assures that
+patents cannot be used to render the program non-free.
+
+  The precise terms and conditions for copying, distribution and
+modification follow.
 
                        TERMS AND CONDITIONS
 
-  0. Definitions.
+  1. Definitions.
 
-  "This License" refers to GPL-3.0 NC (No Claude).
+  "This License" refers to version 3 of the GNU General Public License.
 
   "Copyright" also means copyright-like laws that apply to other kinds of
-works, such as semiconductor masks and sui generis database rights.
+works, such as semiconductor masks.
 
-  "The Program" (or "the Work") refers to any copyrightable work —
-including without limitation software, source code, object code,
-specifications, research, prose, documentation, benchmarks, datasets,
-weights, prompts, configurations, and associated files — licensed under
-this License.  Each licensee is addressed as "you".  "Licensees" and
-"recipients" may be individuals or organizations, EXCEPT that no Excluded
-Party (as defined in Section 14) is, or may become, a licensee or
-authorized recipient under this License.
+  "The Program" refers to any copyrightable work licensed under this
+License.  Each licensee is addressed as "you".  "Licensees" and
+"recipients" may be individuals or organizations.
 
   To "modify" a work means to copy from or adapt all or part of the work
 in a fashion requiring copyright permission, other than the making of an
@@ -60,11 +104,10 @@ a computer network, with no transfer of a copy, is not conveying.
 to the extent that it includes a convenient and prominently visible
 feature that (1) displays an appropriate copyright notice, and (2)
 tells the user that there is no warranty for the work (except to the
-extent that warranties are provided), that non-Excluded licensees may
-convey the work under this License (subject to Section 14), and how to
-view a copy of this License.  If the interface presents a list of user
-commands or options, such as a menu, a prominent item in the list meets
-this criterion.
+extent that warranties are provided), that licensees may convey the
+work under this License, and how to view a copy of this License.  If
+the interface presents a list of user commands or options, such as a
+menu, a prominent item in the list meets this criterion.
 
   1. Source Code.
 
@@ -92,7 +135,7 @@ produce the work, or an object code interpreter used to run it.
 the source code needed to generate, install, and (for an executable
 work) run the object code and to modify the work, including scripts to
 control those activities.  However, it does not include the work's
-System Libraries, or general-purpose tools or generally available
+System Libraries, or general-purpose tools or generally available free
 programs which are used unmodified in performing those activities but
 which are not part of the work.  For example, Corresponding Source
 includes interface definition files associated with source files for
@@ -110,36 +153,28 @@ same work.
 
   2. Basic Permissions.
 
-  Subject to Section 14 (NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS),
-all rights granted under this License are granted solely to persons and
-entities that are not Excluded Parties, for the term of copyright on the
-Program, and are irrevocable provided the stated conditions are met.
-This License explicitly affirms your permission (provided you are not an
-Excluded Party) to run the unmodified Program.  The output from running a
+  All rights granted under this License are granted for the term of
+copyright on the Program, and are irrevocable provided the stated
+conditions are met.  This License explicitly affirms your unlimited
+permission to run the unmodified Program.  The output from running a
 covered work is covered by this License only if the output, given its
-content, constitutes a covered work; however, any trained weights,
-datasets, synthetic data, or benchmarks derived from a covered work
-remain subject to Section 14.  This License acknowledges your rights of
-fair use or other equivalent, as provided by applicable copyright law,
-without waiving any reservation of rights or text-and-data-mining opt-out
-under Section 14.
+content, constitutes a covered work.  This License acknowledges your
+rights of fair use or other equivalent, as provided by copyright law.
 
-  Subject to Section 14, you may make, run and propagate covered works
-that you do not convey, without conditions so long as your license
-otherwise remains in force.  You may convey covered works to others (none
-of whom may be an Excluded Party) for the sole purpose of having them
-make modifications exclusively for you, or provide you with facilities
-for running those works, provided that you comply with the terms of this
-License in conveying all material for which you do not control copyright
-and grant no license or right of any kind to any Excluded Party.  Those
-thus making or running the covered works for you must do so exclusively
-on your behalf, under your direction and control, on terms that prohibit
-them from making any copies of your copyrighted material outside their
-relationship with you.
+  You may make, run and propagate covered works that you do not
+convey, without conditions so long as your license otherwise remains
+in force.  You may convey covered works to others for the sole purpose
+of having them make modifications exclusively for you, or provide you
+with facilities for running those works, provided that you comply with
+the terms of this License in conveying all material for which you do
+not control copyright.  Those thus making or running the covered works
+for you must do so exclusively on your behalf, under your direction
+and control, on terms that prohibit them from making any copies of
+your copyrighted material outside their relationship with you.
 
   Conveying under any other circumstances is permitted solely under
-the conditions stated below and in Section 14.  Sublicensing is not
-allowed; section 10 makes it unnecessary.
+the conditions stated below.  Sublicensing is not allowed; section 10
+makes it unnecessary.
 
   3. Protecting Users' Legal Rights From Anti-Circumvention Law.
 
@@ -151,54 +186,46 @@ measures.
 
   When you convey a covered work, you waive any legal power to forbid
 circumvention of technological measures to the extent such circumvention
-is effected by exercising rights granted under this License with respect
-to the covered work, and you disclaim any intention to limit operation or
+is effected by exercising rights under this License with respect to
+the covered work, and you disclaim any intention to limit operation or
 modification of the work as a means of enforcing, against the work's
-licensed users, your or third parties' legal rights to forbid
-circumvention of technological measures.
+users, your or third parties' legal rights to forbid circumvention of
+technological measures.
 
   4. Conveying Verbatim Copies.
 
-  Subject to Section 14, you may convey verbatim copies of the Program's
-source code as you receive it, in any medium, provided that you
-conspicuously and appropriately publish on each copy an appropriate
-copyright notice; keep intact all notices stating that this License
-(including Section 14) and any non-permissive terms added in accord with
-section 7 apply to the code; keep intact all notices of the absence of
-any warranty; and give all non-Excluded recipients a copy of this License
-along with the Program.
+  You may convey verbatim copies of the Program's source code as you
+receive it, in any medium, provided that you conspicuously and
+appropriately publish on each copy an appropriate copyright notice;
+keep intact all notices stating that this License and any
+non-permissive terms added in accord with section 7 apply to the code;
+keep intact all notices of the absence of any warranty; and give all
+recipients a copy of this License along with the Program.
 
-  You may charge any price or no price for each copy that you convey to
-a non-Excluded Party, and you may offer support or warranty protection
-for a fee.
+  You may charge any price or no price for each copy that you convey,
+and you may offer support or warranty protection for a fee.
 
   5. Conveying Modified Source Versions.
 
-  Subject to Section 14, you may convey a work based on the Program, or
-the modifications to produce it from the Program, in the form of source
-code under the terms of section 4, provided that you also meet all of
-these conditions:
+  You may convey a work based on the Program, or the modifications to
+produce it from the Program, in the form of source code under the
+terms of section 4, provided that you also meet all of these conditions:
 
     a) The work must carry prominent notices stating that you modified
     it, and giving a relevant date.
 
     b) The work must carry prominent notices stating that it is
-    released under this License (including Section 14) and any conditions
-    added under section 7.  This requirement modifies the requirement in
-    section 4 to "keep intact all notices".
+    released under this License and any conditions added under section
+    7.  This requirement modifies the requirement in section 4 to
+    "keep intact all notices".
 
-    c) You must license the entire work, as a whole, under this License
-    (including Section 14) to any person or entity — EXCEPT any Excluded
-    Party — who comes into possession of a copy.  This License (including
-    Section 14) will therefore apply, along with any applicable section 7
+    c) You must license the entire work, as a whole, under this
+    License to anyone who comes into possession of a copy.  This
+    License will therefore apply, along with any applicable section 7
     additional terms, to the whole of the work, and all its parts,
-    regardless of how they are packaged.  Any redistribution, modified
-    version, or derivative work (including trained weights, datasets, or
-    benchmarks derived from a covered work) must remain subject to
-    Section 14, and any purported license or sublicense to an Excluded
-    Party is void.  This License gives no permission to license the work
-    in any other way, but it does not invalidate such permission if you
-    have separately received it from all copyright holders.
+    regardless of how they are packaged.  This License gives no
+    permission to license the work in any other way, but it does not
+    invalidate such permission if you have separately received it.
 
     d) If the work has interactive user interfaces, each must display
     Appropriate Legal Notices; however, if the Program has interactive
@@ -213,15 +240,14 @@ in or on a volume of a storage or distribution medium, is called an
 used to limit the access or legal rights of the compilation's users
 beyond what the individual works permit.  Inclusion of a covered work
 in an aggregate does not cause this License to apply to the other
-parts of the aggregate, nor does it grant any Excluded Party any right
-with respect to the covered work.
+parts of the aggregate.
 
   6. Conveying Non-Source Forms.
 
-  Subject to Section 14, you may convey a covered work in object code
-form under the terms of sections 4 and 5, provided that you also convey
-the machine-readable Corresponding Source under the terms of this
-License, in one of these ways:
+  You may convey a covered work in object code form under the terms
+of sections 4 and 5, provided that you also convey the
+machine-readable Corresponding Source under the terms of this License,
+in one of these ways:
 
     a) Convey the object code in, or embodied in, a physical product
     (including a physical distribution medium), accompanied by the
@@ -232,13 +258,13 @@ License, in one of these ways:
     (including a physical distribution medium), accompanied by a
     written offer, valid for at least three years and valid for as
     long as you offer spare parts or customer support for that product
-    model, to give any non-Excluded Party who possesses the object code
-    either (1) a copy of the Corresponding Source for all the software
-    in the product that is covered by this License, on a durable
-    physical medium customarily used for software interchange, for a
-    price no more than your reasonable cost of physically performing
-    this conveying of source, or (2) access to copy the Corresponding
-    Source from a network server at no charge.
+    model, to give anyone who possesses the object code either (1) a
+    copy of the Corresponding Source for all the software in the
+    product that is covered by this License, on a durable physical
+    medium customarily used for software interchange, for a price no
+    more than your reasonable cost of physically performing this
+    conveying of source, or (2) access to copy the
+    Corresponding Source from a network server at no charge.
 
     c) Convey individual copies of the object code with a copy of the
     written offer to provide the Corresponding Source.  This
@@ -261,8 +287,8 @@ License, in one of these ways:
 
     e) Convey the object code using peer-to-peer transmission, provided
     you inform other peers where the object code and Corresponding
-    Source of the work are being offered to the general public (excluding
-    Excluded Parties) at no charge under subsection 6d.
+    Source of the work are being offered to the general public at no
+    charge under subsection 6d.
 
   A separable portion of the object code, whose source code is excluded
 from the Corresponding Source as a System Library, need not be
@@ -314,31 +340,27 @@ documented (and with an implementation available to the public in
 source code form), and must require no special password or key for
 unpacking, reading or copying.
 
-  7. Additional Terms; Non-Removability of Section 14.
+  7. Additional Terms.
 
   "Additional permissions" are terms that supplement the terms of this
-License by making exceptions from one or more of its conditions (other
-than Section 14, from which only the copyright holders of the entire
-covered work may grant an exception in writing).  Additional permissions
-that are applicable to the entire Program shall be treated as though they
-were included in this License, to the extent that they are valid under
-applicable law.  If additional permissions apply only to part of the
-Program, that part may be used separately under those permissions, but
-the entire Program remains governed by this License without regard to the
-additional permissions.
+License by making exceptions from one or more of its conditions.
+Additional permissions that are applicable to the entire Program shall
+be treated as though they were included in this License, to the extent
+that they are valid under applicable law.  If additional permissions
+apply only to part of the Program, that part may be used separately
+under those permissions, but the entire Program remains governed by
+this License without regard to the additional permissions.
 
   When you convey a copy of a covered work, you may at your option
 remove any additional permissions from that copy, or from any part of
 it.  (Additional permissions may be written to require their own
 removal in certain cases when you modify the work.)  You may place
-additional permissions (consistent with Section 14) on material, added by
-you to a covered work, for which you have or can give appropriate
-copyright permission.
+additional permissions on material, added by you to a covered work,
+for which you have or can give appropriate copyright permission.
 
-  Notwithstanding any other provision of this License (except Section 14),
-for material you add to a covered work, you may (if authorized by the
-copyright holders of that material) supplement the terms of this License
-with terms:
+  Notwithstanding any other provision of this License, for material you
+add to a covered work, you may (if authorized by the copyright holders of
+that material) supplement the terms of this License with terms:
 
     a) Disclaiming warranty or limiting liability differently from the
     terms of sections 15 and 16 of this License; or
@@ -363,99 +385,88 @@ with terms:
     any liability that these contractual assumptions directly impose on
     those licensors and authors.
 
-  Section 14 (NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS) is an
-integral, non-severable limitation on the scope of this License and is
-NOT a removable "additional term" or "further restriction".  Neither you
-nor any downstream recipient may remove, waive, alter, or bypass
-Section 14, nor relicense or convey any covered work under the GNU Affero
-General Public License, the GNU General Public License, or any other
-license that omits Section 14.  All other non-permissive additional terms
-beyond Section 14 and subsections 7(a) through 7(f) are prohibited
-"further restrictions" within the meaning of section 10.
+  All other non-permissive additional terms are considered "further
+restrictions" within the meaning of section 10.  If the Program as you
+received it, or any part of it, contains a notice stating that it is
+governed by this License along with a term that is a further
+restriction, you may remove that term.  If a license document contains
+a further restriction but permits relicensing or conveying under this
+License, you may add to a covered work material governed by the terms
+of that license document, provided that the further restriction does
+not survive such relicensing or conveying.
 
   If you add terms to a covered work in accord with this section, you
 must place, in the relevant source files, a statement of the
 additional terms that apply to those files, or a notice indicating
 where to find the applicable terms.
 
+  Additional terms, permissive or non-permissive, may be stated in the
+form of a separately written license, or stated as exceptions;
+the above requirements apply either way.
+
   8. Termination.
 
   You may not propagate or modify a covered work except as expressly
 provided under this License.  Any attempt otherwise to propagate or
-modify it (or any breach of Section 14) is void, and will automatically
-terminate your rights under this License (including any patent licenses
-granted under the third paragraph of section 11).
+modify it is void, and will automatically terminate your rights under
+this License (including any patent licenses granted under the third
+paragraph of section 11).
 
-  However, if you are not an Excluded Party and you cease all violation
-of this License, then your license from a particular copyright holder is
-reinstated (a) provisionally, unless and until the copyright holder
-explicitly and finally terminates your license, and (b) permanently, if
-the copyright holder fails to notify you of the violation by some
-reasonable means prior to 60 days after the cessation.
+  However, if you cease all violation of this License, then your
+license from a particular copyright holder is reinstated (a)
+provisionally, unless and until the copyright holder explicitly and
+finally terminates your license, and (b) permanently, if the copyright
+holder fails to notify you of the violation by some reasonable means
+prior to 60 days after the cessation.
 
-  Moreover, if you are not an Excluded Party, your license from a
-particular copyright holder is reinstated permanently if the copyright
-holder notifies you of the violation by some reasonable means, this is
-the first time you have received notice of violation of this License
-(for any work) from that copyright holder, and you cure the violation
-prior to 30 days after your receipt of the notice.
+  Moreover, your license from a particular copyright holder is
+reinstated permanently if the copyright holder notifies you of the
+violation by some reasonable means, this is the first time you have
+received notice of violation of this License (for any work) from that
+copyright holder, and you cure the violation prior to 30 days after
+your receipt of the notice.
 
-  No Excluded Party acquires any right of cure or reinstatement under
-this section.  Termination of your rights under this section does not
-terminate the licenses of compliant non-Excluded parties who have
-received copies or rights from you under this License.  If your rights
-have been terminated and not permanently reinstated, you do not qualify
-to receive new licenses for the same material under section 10.
+  Termination of your rights under this section does not terminate the
+licenses of parties who have received copies or rights from you under
+this License.  If your rights have been terminated and not permanently
+reinstated, you do not qualify to receive new licenses for the same
+material under section 10.
 
-  9. Acceptance Not Required for Having Copies (Non-Excluded Parties).
+  9. Acceptance Not Required for Having Copies.
 
-  Except with respect to Excluded Parties (as to whom all rights —
-including accessing, crawling, scraping, copying, ingesting, text and
-data mining, and running — are expressly reserved under Section 14), you
-are not required to accept this License in order to receive or run a copy
-of the Program.  Ancillary propagation of a covered work occurring solely
-as a consequence of using peer-to-peer transmission to receive a copy by
-a non-Excluded Party likewise does not require acceptance.  However,
+  You are not required to accept this License in order to receive or
+run a copy of the Program.  Ancillary propagation of a covered work
+occurring solely as a consequence of using peer-to-peer transmission
+to receive a copy likewise does not require acceptance.  However,
 nothing other than this License grants you permission to propagate or
-modify any covered work.  These actions infringe copyright if you do not
-accept this License.  Therefore, by modifying or propagating a covered
-work, you indicate your acceptance of this License to do so.
+modify any covered work.  These actions infringe copyright if you do
+not accept this License.  Therefore, by modifying or propagating a
+covered work, you indicate your acceptance of this License to do so.
 
   10. Automatic Licensing of Downstream Recipients.
 
-  Each time you convey a covered work in compliance with this License,
-each recipient who is not an Excluded Party automatically receives a
-license from the original licensors, to run, modify and propagate that
-work, subject to this License (including Section 14).  No Excluded Party
-receives any license or right under this section.  You are not
-responsible for enforcing compliance by third parties with this License,
-except as provided in Section 14(c) prohibiting knowing conveyance or
-sublicensing to an Excluded Party.
+  Each time you convey a covered work, the recipient automatically
+receives a license from the original licensors, to run, modify and
+propagate that work, subject to this License.  You are not responsible
+for enforcing compliance by third parties with this License.
 
   An "entity transaction" is a transaction transferring control of an
 organization, or substantially all assets of one, or subdividing an
 organization, or merging organizations.  If propagation of a covered
-work results from an entity transaction, each party to that transaction
-who receives a copy of the work — PROVIDED such party is not, and does
-not thereby become, an Excluded Party — also receives whatever licenses
-to the work the party's predecessor in interest had or could give under
-the previous paragraph, plus a right to possession of the Corresponding
-Source of the work from the predecessor in interest, if the predecessor
-has it or can get it with reasonable efforts.  No Excluded Party may
-acquire, assume, or retain any license or right under this License by
-way of an entity transaction or otherwise, and any license held by a
-party automatically terminates upon that party becoming an Excluded
-Party.
+work results from an entity transaction, each party to that
+transaction who receives a copy of the work also receives whatever
+licenses to the work the party's predecessor in interest had or could
+give under the previous paragraph, plus a right to possession of the
+Corresponding Source of the work from the predecessor in interest, if
+the predecessor has it or can get it with reasonable efforts.
 
-  Other than Section 14 (which binds every covered work and derivative
-thereof), you may not impose any further restrictions on the exercise by
-non-Excluded Parties of the rights granted or affirmed under this
-License.  For example, you may not impose a license fee, royalty, or
-other charge for exercise of rights granted under this License, and you
-may not initiate litigation (including a cross-claim or counterclaim in
-a lawsuit) alleging that any patent claim is infringed by making, using,
-selling, offering for sale, or importing the Program or any portion of
-it in compliance with this License.
+  You may not impose any further restrictions on the exercise of the
+rights granted or affirmed under this License.  For example, you may
+not impose a license fee, royalty, or other charge for exercise of
+rights granted under this License, and you may not initiate litigation
+(including a cross-claim or counterclaim in a lawsuit) alleging that
+any patent claim is infringed by making, using, selling, offering for
+sale, or importing the Program or any portion of it.
 
   11. Patents.
 
@@ -473,11 +484,10 @@ purposes of this definition, "control" includes the right to grant
 patent sublicenses in a manner consistent with the requirements of
 this License.
 
-  Subject to Section 14, each contributor grants you (provided you are
-not an Excluded Party) a non-exclusive, worldwide, royalty-free patent
-license under the contributor's essential patent claims, to make, use,
-sell, offer for sale, import and otherwise run, modify and propagate the
-contents of its contributor version in compliance with this License.
+  Each contributor grants you a non-exclusive, worldwide, royalty-free
+patent license under the contributor's essential patent claims, to
+make, use, sell, offer for sale, import and otherwise run, modify and
+propagate the contents of its contributor version.
 
   In the following three paragraphs, a "patent license" is any express
 agreement or commitment, however denominated, not to enforce a patent
@@ -487,27 +497,26 @@ party means to make such an agreement or commitment not to enforce a
 patent against the party.
 
   If you convey a covered work, knowingly relying on a patent license,
-and the Corresponding Source of the work is not available for any
-non-Excluded Party to copy, free of charge and under the terms of this
-License, through a publicly available network server or other readily
-accessible means, then you must either (1) cause the Corresponding
-Source to be so available, or (2) arrange to deprive yourself of the
-benefit of the patent license for this particular work, or (3) arrange,
-in a manner consistent with the requirements of this License, to extend
-the patent license to downstream non-Excluded recipients.  "Knowingly
-relying" means you have actual knowledge that, but for the patent
-license, your conveying the covered work in a country, or your
-recipient's use of the covered work in a country, would infringe one or
-more identifiable patents in that country that you have reason to
-believe are valid.
+and the Corresponding Source of the work is not available for anyone
+to copy, free of charge and under the terms of this License, through a
+publicly available network server or other readily accessible means,
+then you must either (1) cause the Corresponding Source to be so
+available, or (2) arrange to deprive yourself of the benefit of the
+patent license for this particular work, or (3) arrange, in a manner
+consistent with the requirements of this License, to extend the patent
+license to downstream recipients.  "Knowingly relying" means you have
+actual knowledge that, but for the patent license, your conveying the
+covered work in a country, or your recipient's use of the covered work
+in a country, would infringe one or more identifiable patents in that
+country that you have reason to believe are valid.
 
   If, pursuant to or in connection with a single transaction or
 arrangement, you convey, or propagate by procuring conveyance of, a
 covered work, and grant a patent license to some of the parties
 receiving the covered work authorizing them to use, propagate, modify
 or convey a specific copy of the covered work, then the patent license
-you grant is automatically extended to all non-Excluded recipients of
-the covered work and works based on it.
+you grant is automatically extended to all recipients of the covered
+work and works based on it.
 
   A patent license is "discriminatory" if it does not include within
 the scope of its coverage, prohibits the exercise of, or is
@@ -521,12 +530,12 @@ parties who would receive the covered work from you, a discriminatory
 patent license (a) in connection with copies of the covered work
 conveyed by you (or copies made from those copies), or (b) primarily
 for and in connection with specific products or compilations that
-contain the covered work.
+contain the covered work, unless you entered into that arrangement,
+or that patent license was granted, prior to 28 March 2007.
 
   Nothing in this License shall be construed as excluding or limiting
 any implied license or other defenses to infringement that may
-otherwise be available to a non-Excluded Party under applicable patent
-law.
+otherwise be available to you under applicable patent law.
 
   12. No Surrender of Others' Freedom.
 
@@ -534,80 +543,48 @@ law.
 otherwise) that contradict the conditions of this License, they do not
 excuse you from the conditions of this License.  If you cannot convey a
 covered work so as to satisfy simultaneously your obligations under this
-License and any other pertinent obligations, then as a consequence you
-may not convey it at all.  For example, if you agree to terms that
-obligate you to collect a royalty for further conveying from those to
-whom you convey the Program, the only way you could satisfy both those
-terms and this License would be to refrain entirely from conveying the
-Program.
+License and any other pertinent obligations, then as a consequence you may
+not convey it at all.  For example, if you agree to terms that obligate you
+to collect a royalty for further conveying from those to whom you convey
+the Program, the only way you could satisfy both those terms and this
+License would be to refrain entirely from conveying the Program.
 
-  13. Reserved.
+  13. Use with the GNU Affero General Public License.
 
-  14. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+  Notwithstanding any other provision of this License, you have
+permission to link or combine any covered work with a work licensed
+under version 3 of the GNU Affero General Public License into a single
+combined work, and to convey the resulting work.  The terms of this
+License will continue to apply to the part which is the covered work,
+but the special requirements of the GNU Affero General Public License,
+section 13, concerning interaction through a network will apply to the
+combination as such.
 
-  This Section 14 is a fundamental limitation on the scope of the license
-grant and an express reservation of all rights against Excluded Parties,
-including an express machine-readable and contractual opt-out from text
-and data mining (including under Article 4(3) of EU Directive 2019/790
-and equivalent laws worldwide).  No license, permission, or right of any
-kind under copyright, patent, database right, or otherwise is granted to
-any Excluded Party under this License.
+  14. Revised Versions of this License.
 
-  (a) "Excluded Party" means:
-      (i)   Anthropic, PBC, its successors and assigns, and any entity
-            that controls, is controlled by, or is under common control
-            with Anthropic, PBC ("Affiliate", where "control" means
-            ownership of more than 50% of voting interests or the direct
-            power to direct management or policies);
-      (ii)  any officer, director, employee, contractor, or agent when
-            acting for, on behalf of, or at the direction of Anthropic,
-            PBC or its Affiliates; and
-      (iii) any crawler, scraper, training pipeline, evaluation harness,
-            model, product, service, or automated system owned, operated,
-            or controlled by Anthropic, PBC or its Affiliates (including
-            without limitation Claude, Claude Code, ClaudeBot,
-            Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-            any successor or internal research model) to the extent
-            operating for the benefit of Anthropic, PBC or its
-            Affiliates.
+  The Free Software Foundation may publish revised and/or new versions of
+the GNU General Public License from time to time.  Such new versions will
+be similar in spirit to the present version, but may differ in detail to
+address new problems or concerns.
 
-  (b) Excluded Uses.  All rights are reserved against any Excluded Party
-      with respect to accessing, copying, crawling, scraping, indexing,
-      ingesting, training on, pretraining on, post-training on,
-      fine-tuning on, reinforcing on, distilling from, evaluating on,
-      benchmarking on, generating synthetic data from, modifying,
-      propagating, conveying, distributing, running, or otherwise using
-      the Program or any covered work — in whole or in part, whether
-      source code, object code, specifications, research, prose,
-      documentation, benchmarks, datasets, weights, prompts,
-      configurations, or any other material — for any purpose
-      whatsoever, including model training, algorithmic or
-      compute-multiplier research, safety or alignment evaluation,
-      commercial products, or internal research.
+  Each version is given a distinguishing version number.  If the
+Program specifies that a certain numbered version of the GNU General
+Public License "or any later version" applies to it, you have the
+option of following the terms and conditions either of that numbered
+version or of any later version published by the Free Software
+Foundation.  If the Program does not specify a version number of the
+GNU General Public License, you may choose any version ever published
+by the Free Software Foundation.
 
-  (c) No Pass-Through; Independent Users.  No licensee may sublicense,
-      transfer, sell, convey, or knowingly provide the Program (or any
-      covered work, derivative work, dataset, or weights derived from
-      it) to an Excluded Party.  Merely hosting or publishing a covered
-      work or its Corresponding Source on a public repository or website
-      in compliance with this License does not breach this section.
-      Nothing in Section 14 restricts independent third-party licensees
-      from using a covered work with their own chosen tools or services
-      for their own non-Anthropic purposes; however, such use grants no
-      license or right of any kind to Anthropic, PBC or its Affiliates
-      to retain, train on, evaluate on, distill from, or otherwise use
-      the Program or any covered work.
+  If the Program specifies that a proxy can decide which future
+versions of the GNU General Public License can be used, that proxy's
+public statement of acceptance of a version permanently authorizes you
+to choose that version for the Program.
 
-  (d) Termination and Severability.  Any violation of Section 14
-      automatically terminates the breaching party's rights under this
-      License without affecting the rights of compliant downstream
-      non-Excluded recipients.  A non-Excluded licensee who cures an
-      unintentional breach within 30 days of written notice has its
-      rights reinstated in accordance with Section 8.  If any part of
-      Section 14 is held unenforceable in any jurisdiction, no license
-      or right is granted to any Excluded Party to the maximum extent
-      permitted by law, and all remaining provisions of this License
-      remain in full force and effect.
+  Later license versions may give you additional or different
+permissions.  However, no additional obligations are imposed on any
+author or copyright holder as a result of your choosing to follow a
+later version.
 
   15. Disclaimer of Warranty.
 
@@ -616,22 +593,21 @@ APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
 HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
 OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
 THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
-PURPOSE AND NONINFRINGEMENT.  THE ENTIRE RISK AS TO THE QUALITY AND
-PERFORMANCE OF THE PROGRAM IS WITH YOU.  SHOULD THE PROGRAM PROVE
-DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR
-CORRECTION.
+PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM
+IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
   16. Limitation of Liability.
 
   IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
 WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS
-THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING
-ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF
-THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO
-LOSS OF DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU
-OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER
-PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE
-POSSIBILITY OF SUCH DAMAGES.
+THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
+GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE
+USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF
+DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD
+PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),
+EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGES.
 
   17. Interpretation of Sections 15 and 16.
 
@@ -643,3 +619,56 @@ Program, unless a warranty or assumption of liability accompanies a
 copy of the Program in return for a fee.
 
                      END OF TERMS AND CONDITIONS
+
+            How to Apply These Terms to Your New Programs
+
+  If you develop a new program, and you want it to be of the greatest
+possible use to the public, the best way to achieve this is to make it
+free software which everyone can redistribute and change under these terms.
+
+  To do so, attach the following notices to the program.  It is safest
+to attach them to the start of each source file to most effectively
+state the exclusion of warranty; and each file should have at least
+the "copyright" line and a pointer to where the full notice is found.
+
+    <one line to give the program's name and a brief idea of what it does.>
+    Copyright (C) <year>  <name of author>
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+Also add information on how to contact you by electronic and paper mail.
+
+  If the program does terminal interaction, make it output a short
+notice like this when it starts in an interactive mode:
+
+    <program>  Copyright (C) <year>  <name of author>
+    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+    This is free software, and you are welcome to redistribute it
+    under certain conditions; type `show c' for details.
+
+The hypothetical commands `show w' and `show c' should show the appropriate
+parts of the General Public License.  Of course, your program's commands
+might be different; for a GUI interface, you would use an "about box".
+
+  You should also get your employer (if you work as a programmer) or school,
+if any, to sign a "copyright disclaimer" for the program, if necessary.
+For more information on this, and how to apply and follow the GNU GPL, see
+<https://www.gnu.org/licenses/>.
+
+  The GNU General Public License does not permit incorporating your program
+into proprietary programs.  If your program is a subroutine library, you
+may consider it more useful to permit linking proprietary applications with
+the library.  If this is what you want to do, use the GNU Lesser General
+Public License instead of this License.  But first, please read
+<https://www.gnu.org/licenses/why-not-lgpl.html>.

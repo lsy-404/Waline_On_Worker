@@ -2,7 +2,7 @@
 
 # Waline on Worker
 
-[![License: GPL-3.0 NC](https://img.shields.io/badge/License-GPL--3.0_NC-blue.svg)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.1.0-brightgreen.svg)](CHANGELOG)
 
 A [Waline](https://waline.js.org/) comment system backend implementation running on **Cloudflare Workers**, utilizing **D1 (SQLite)** for data storage. It implements the vast majority of Waline's core features.
@@ -125,4 +125,4 @@ Please refer to the [documentation](docs/README.md) for detailed deployment step
 
 ## License
 
-[GPL-3.0 NC](LICENSE)
+[GPL-3.0](LICENSE)
