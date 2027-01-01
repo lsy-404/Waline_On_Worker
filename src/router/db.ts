@@ -15,6 +15,29 @@ import {
 
 export const dbRoutes = new Hono<{ Bindings: Env; Variables: Variables }>();
 
+// Nullable integer reference columns on Comment (empty strings must become NULL, numeric strings become integers)
+const COMMENT_NULLABLE_INT_COLS = new Set(["pid", "rid", "user_id"]);
+
+// Unique conflict columns for upsert during migration imports
+const UPSERT_CONFLICT_KEY: Record<string, string> = {
+	Users: "email",
+	Counter: "url",
+};
+
+function normalizeColumnValue(
+	table: string,
+	key: string,
+	value: unknown,
+): unknown {
+	if (table === "Comment" && COMMENT_NULLABLE_INT_COLS.has(key)) {
+		if (value === null || value === "") return null;
+		if (typeof value === "string" && /^d+$/.test(value.trim())) {
+			return Number(value.trim());
+		}
+	}
+	return value;
+}
+
 // Table name mapping: Waline logical name → D1 table name
 const TABLE_MAP: Record<string, string> = {
 	Comment: "wl_Comment",
@@ -155,17 +178,42 @@ dbRoutes.post("/", async (c) => {
 	delete body.objectId;
 	delete body.id;
 
-	// Only keep allowed, non-null columns
-	const keys = Object.keys(body).filter(
-		(k) => allowedCols.has(k) && body[k] !== null && body[k] !== undefined,
-	);
+	// Normalize nullable reference columns and keep only allowed, non-null columns
+	const normalized: Record<string, unknown> = {};
+	for (const k of Object.keys(body)) {
+		if (!allowedCols.has(k) || body[k] === undefined) continue;
+		const val = normalizeColumnValue(table, k, body[k]);
+		if (val !== null && val !== undefined) normalized[k] = val;
+	}
+	const keys = Object.keys(normalized);
 	if (keys.length === 0) {
 		return c.json({ errno: 1, errmsg: "Empty data" }, 400);
 	}
 
 	const cols = keys.map((k) => `"${k}"`).join(", ");
 	const placeholders = keys.map(() => "?").join(", ");
-	const values = keys.map((k) => body[k]);
+	const values = keys.map((k) => normalized[k]);
+
+	const conflictKey = UPSERT_CONFLICT_KEY[table];
+	if (conflictKey && keys.includes(conflictKey)) {
+		const updateKeys = keys.filter((k) => k !== conflictKey);
+		const setClause =
+			updateKeys.length > 0
+				? updateKeys.map((k) => `"${k}" = excluded."${k}"`).join(", ")
+				: `"${conflictKey}" = excluded."${conflictKey}"`;
+		const row = await c.env.DB.prepare(
+			`INSERT INTO "${tableName}" (${cols}) VALUES (${placeholders}) ON CONFLICT("${conflictKey}") DO UPDATE SET ${setClause} RETURNING id`,
+		)
+			.bind(...values)
+			.first<{ id: number }>();
+		if (!row) {
+			return c.json({ errno: 1, errmsg: "Insert failed" }, 500);
+		}
+		return c.json({
+			errno: 0,
+			data: { objectId: String(row.id) },
+		});
+	}
 
 	const statement = c.env.DB.prepare(
 		`INSERT INTO "${tableName}" (${cols}) VALUES (${placeholders})`,
@@ -211,13 +259,22 @@ dbRoutes.put("/", async (c) => {
 	delete body.id;
 	delete body.createdAt;
 
-	const keys = Object.keys(body).filter(
-		(k) => allowedCols.has(k) && body[k] !== null && body[k] !== undefined,
-	);
+	const normalized: Record<string, unknown> = {};
+	for (const k of Object.keys(body)) {
+		if (!allowedCols.has(k) || body[k] === undefined) continue;
+		const val = normalizeColumnValue(table, k, body[k]);
+		if (
+			val !== null ||
+			(table === "Comment" && COMMENT_NULLABLE_INT_COLS.has(k))
+		) {
+			normalized[k] = val;
+		}
+	}
+	const keys = Object.keys(normalized);
 	const statements: D1PreparedStatement[] = [];
 	if (keys.length > 0) {
 		const setClauses = keys.map((k) => `"${k}" = ?`).join(", ");
-		const values = keys.map((k) => body[k]);
+		const values = keys.map((k) => normalized[k]);
 		statements.push(
 			c.env.DB.prepare(
 				`UPDATE "${tableName}" SET ${setClauses}, "updatedAt" = datetime('now') WHERE id = ?`,
